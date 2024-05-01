@@ -1,6 +1,6 @@
 Welcome to the roboRULES wiki!
 
-roboRULES is powered by predictive AI. Each year, more than 1000 bills are introduced and assigned to policy committees in the California Senate and Assembly. roboRULES trains on these bill-committee pairs, and uses what it learns to predict how future bills are likely to be assigned.
+roboRULES is powered by predictive AI. Each year, more than 1000 bills are introduced and assigned to policy committees in the California State Senate and State Assembly. roboRULES trains on these bill-committee pairs, and uses what it learns to predict how future bills are likely to be assigned.
 
 This wiki explains how to generate a bill report that roboRULES can read and analyze, as well as how to use roboRULES to analyze that report.
 
