@@ -6,4 +6,4 @@ This wiki explains how to generate a bill report that roboRULES can read and ana
 
 roboRULES is released once per year, prior to the start of the legislative session. roboRULES only considers the previous 8-9 years when making predictions. roboRULES is not good at predicting committee assignments for bills that address completely unfamiliar topics. 
 
-Finally, roboRULES should never be used as evidence that a bill was assigned incorrectly. roboRULES is not smarter than the experts in the Rules Committees, and roboRULES does not engage in politics.
+Finally, roboRULES should never be used as evidence that a bill was assigned incorrectly. roboRULES is not smarter than Rules Committee. roboRULES actively chooses not to engage in politics.
